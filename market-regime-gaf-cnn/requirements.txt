@@ -1,0 +1,12 @@
+# Market Regime Classification — GAF + CNN
+# Tested with Python 3.10, TensorFlow 2.21 (Keras 3), CUDA GPU optional.
+tensorflow>=2.16
+yfinance>=0.2.54
+pyts>=0.13.0
+scikit-learn>=1.4
+scipy>=1.11
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+notebook>=7
